@@ -79,10 +79,6 @@ The gate-level schematic was built in Virtuoso from the netlist synthesized at a
 
 The time per task describes this directed test, whose engine-completion pulses are fixed every 6 cycles. It is not the dispatcher's peak rate.
 
-## Known limitation
-
-The dispatch outputs, the queue dequeue and the engine busy update are all registered. For one cycle after a dispatch decision, the queue and busy flags still show the old state, so the same task can be dispatched twice. The fix is to make the dequeue and busy update combinational, or to hold dispatch for one cycle after each decision.
-
 ## Repository layout
 
 ```
